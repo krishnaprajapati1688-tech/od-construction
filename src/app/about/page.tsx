@@ -53,7 +53,7 @@ export default function AboutPage() {
                 <p className="dim-tick mt-1 text-midnight-500 dark:text-white/45">Founded</p>
               </div>
               <div>
-                <p className="font-display text-2xl font-semibold text-gold-500">₹5 Cr+</p>
+                <p className="font-display text-2xl font-semibold text-gold-500">₹6 Cr+</p>
                 <p className="dim-tick mt-1 text-midnight-500 dark:text-white/45">Company Value</p>
               </div>
               <div>

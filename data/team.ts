@@ -34,6 +34,6 @@ export const team: TeamMember[] = [
     name: 'Krishna Prajapati',
     role: 'Digital Operations Manager',
     bio: 'Leads digital operations, documentation and process modernization \u2014 bringing structured, transparent reporting to every project milestone.',
-    image: 'krishna-prajapati.jpg',
+    image: 'krishna-prajapati.jpeg',
   },
 ];
